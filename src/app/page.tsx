@@ -62,12 +62,12 @@ export default function Home() {
                                         data-aos-delay="300"
                                         className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 mt-6 items-center justify-center lg:justify-start"
                                     >
-                                        <button
-                                            type="button"
-                                            className="rounded-full hover:shadow-md hover:shadow-cyan-500/50 transition duration-300 px-8 py-4 text-lg bg-gradient-to-r from-cyan-500 to-cyan-600 border border-cyan-500 text-white max-w-fit font-semibold"
+                                        <Link
+                                            href="#contact"
+                                            className="inline-block rounded-full hover:shadow-md hover:shadow-cyan-500/50 transition duration-300 px-8 py-4 text-lg bg-gradient-to-r from-cyan-500 to-cyan-600 border border-cyan-500 text-white max-w-fit font-semibold"
                                         >
                                             Hubungi Sekarang!
-                                        </button>
+                                        </Link>
                                     </div>
                                 </div>
                             </div>
@@ -138,13 +138,11 @@ export default function Home() {
                                 bawah untuk memeriksa status cucian Anda
                                 sekarang juga!
                             </p>
-                            <Link href="#">
-                                <button
-                                    type="button"
-                                    className="rounded-full hover:shadow-md hover:shadow-cyan-500/50 transition duration-300 px-10 py-4 text-lg bg-gradient-to-r from-cyan-500 to-cyan-600 border border-cyan-500 text-white font-semibold"
-                                >
-                                    Cek Sekarang
-                                </button>
+                            <Link
+                                href="#contact"
+                                className="inline-block rounded-full hover:shadow-md hover:shadow-cyan-500/50 transition duration-300 px-10 py-4 text-lg bg-gradient-to-r from-cyan-500 to-cyan-600 border border-cyan-500 text-white font-semibold"
+                            >
+                                Cek Sekarang
                             </Link>
                         </div>
                     </section>
@@ -288,9 +286,9 @@ export default function Home() {
                                         key={step.id}
                                         className={`flex flex-col items-center space-y-4 text-center shadow-lg bg-white border border-gray-100 rounded-2xl hover:border-cyan-500 p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 min-h-[300px] ${idx % 2 === 0 ? "lg:-translate-y-4" : "lg:translate-y-4"}`}
                                     >
-                                        <h1 className="text-lg text-cyan-500 font-bold">
+                                        <span className="text-lg text-cyan-500 font-bold">
                                             Tahap {step.id}
-                                        </h1>
+                                        </span>
                                         <svg
                                             xmlns="http://www.w3.org/2000/svg"
                                             viewBox="0 0 640 512"
@@ -546,7 +544,10 @@ export default function Home() {
             </main>
 
             {/* Footer yang sudah dirapikan sepenuhnya */}
-            <footer className="w-full bg-gradient-to-b from-cyan-600 to-cyan-700 text-white py-8">
+            <footer
+                id="contact"
+                className="w-full bg-gradient-to-b from-cyan-600 to-cyan-700 text-white py-8"
+            >
                 <div className="max-w-screen-xl mx-auto px-6 lg:px-8">
                     <div className="grid grid-cols-1 md:grid-cols-4 gap-10 lg:gap-12">
                         {/* Kolom 1: Logo + Deskripsi singkat */}

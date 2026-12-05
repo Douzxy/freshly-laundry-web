@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="id" className="scroll-smooth">
       <body
         className={`${poppins.variable} ${inter.variable} font-sans antialiased min-h-screen bg-gray-100`}
       >

@@ -79,7 +79,7 @@ export default function Promo() {
 
                         <div className="flex justify-center lg:justify-start">
                             <Link
-                                href="#cta"
+                                href="#contact"
                                 className="flex w-fit items-center justify-center px-8 py-3 bg-orange-600 text-white font-semibold rounded-lg shadow-xl hover:bg-orange-500 hover:scale-105 transition duration-300 ease-in-out transform"
                             >
                                 Ambil Promo Sekarang!

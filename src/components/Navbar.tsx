@@ -79,7 +79,7 @@ export default function Navbar() {
                 isScrolled
                   ? "bg-cyan-500 text-white hover:bg-cyan-600 shadow-md shadow-cyan-500/30 border-none"
                   : // Mode belum scroll: teks cyan + border cyan + hover cyan semi
-                    "bg-transparent text-cyan-500 border-2 border-cyan-500/80 hover:bg-cyan-500/80 hover:border-cyan-500/80 hover:text-cyan-500 hover:shadow-md hover:shadow-cyan-500/30 hover:text-white"
+                    "bg-transparent text-cyan-500 border-2 border-cyan-500/80 hover:bg-cyan-500/80 hover:border-cyan-500/80 hover:shadow-md hover:shadow-cyan-500/30 hover:text-white"
               }`}
             >
               Login
@@ -153,7 +153,7 @@ export default function Navbar() {
                 <path
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374..."
+                  d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
                 />
               </svg>
               <span className="mt-1">Cara Kerja</span>

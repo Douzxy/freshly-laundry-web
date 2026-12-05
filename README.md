@@ -1,66 +1,55 @@
-# Freshly Laundry
+# Freshly Laundry — Landing Page (UKOM SMK RPL Archive)
 
-![Freshly Laundry Screenshot](./public/images/freshly-laundry.png)
+![Freshly Laundry Landing Page Preview](public/images/freshly-laundry.png)
 
-`freshly-laundry` is the codebase for the marketing site of a laundry and dry-cleaning service built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, and **Preline UI**.
+Landing page pemasaran untuk **Freshly Laundry** yang dibangun dengan **Next.js (App Router), React, TypeScript, Tailwind CSS, dan Preline UI** sebagai bagian dari proyek **Uji Kompetensi Keahlian (UKOM) Kelas 12 SMK RPL** (berpasangan dengan sistem admin `freshly-laundry-admin`).
 
-The goal of the project is to provide a modern, responsive landing page that highlights service features, promotional offers, and basic navigation. It provides smooth scrolling and animations using **AOS (Animate On Scroll)**.
+---
 
-## 🚀 Technologies Used
+## Fitur Utama
 
-- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **UI Components**: [Preline](https://preline.co/)
-- **Animations**: [AOS (Animate On Scroll)](https://michalsnik.github.io/aos/)
+- **Hero & Call-to-Action**: Tampilan utama responsif beserta tautan langsung ke bagian kontak.
+- **Cek Status Cucian**: Kartu ajakan menuju halaman pelacakan status cucian pelanggan.
+- **Layanan Satuan & Kiloan**: Informasi jenis layanan laundry dengan animasi scroll (AOS).
+- **Promo Countdown 24 Jam**: Seksi penawaran spesial dengan hitung mundur dinamis.
+- **Alur Cara Kerja 4 Tahap**: Penjelasan proses pemesanan, penjemputan, pencucian, hingga pengantaran.
+- **Peta Lokasi Interaktif**: Embed Google Maps untuk lokasi outlet.
+- **Statistik & Testimoni**: Ringkasan pencapaian serta carousel ulasan pelanggan menggunakan Preline UI.
+- **FAQ Accordion**: Daftar pertanyaan umum interaktif dengan komponen accordion Preline.
+- **Navigasi Responsif**: Navbar desktop transparan/solid saat scroll serta bottom navigation bar untuk perangkat mobile.
 
-## 🛠️ Getting Started (Development)
+---
 
-To work on the project locally, you need Node.js (v18+ recommended) or a compatible runtime. Clone the repository and install the dependencies with your preferred package manager:
+## Teknologi
 
-```bash
-npm install
-# or
-yarn install
-# or
-pnpm install
+- **Framework**: Next.js 16 (App Router) & React 19
+- **Bahasa**: TypeScript 5
+- **Styling**: Tailwind CSS 3 (Typography, Forms, Aspect Ratio)
+- **UI & Animasi**: Preline UI & AOS (Animate On Scroll)
+- **Kualitas Kode**: ESLint 9
+
+---
+
+## Struktur Project
+
+```text
+├── public/
+│   └── images/                # Aset ilustrasi, logo, ikon, dan tangkapan layar
+└── src/
+    ├── app/
+    │   ├── globals.css        # Styling global & utilitas gradien
+    │   ├── layout.tsx         # Root layout, metadata, Google Fonts, AOS & Preline init
+    │   └── page.tsx           # Halaman utama landing page Freshly Laundry
+    └── components/
+        ├── AOSInit.tsx        # Inisialisasi animasi scroll AOS
+        ├── Navbar.tsx         # Navigasi desktop & mobile bottom bar
+        ├── PrelineScript.tsx  # Inisialisasi komponen interaktif Preline UI
+        └── Promo.tsx          # Seksi promo beserta countdown timer
 ```
 
-Then, start the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+## Hak Cipta
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the site. Editing files under `src/app` or `src/components` will trigger a hot reload.
-
-## 📁 Project Structure
-
-- `src/app` – Application routes and global layouts (Next.js App Router).
-- `src/components` – Reusable UI pieces like `Navbar`, `Promo`, `AOSInit`, etc.
-- `public` – Static assets (images, icons, logos, etc.)
-
-Fonts are configured using the built-in `next/font` utility, and Tailwind is used for styling via `tailwind.config.ts`.
-
-## ⚙️ Helpful Commands
-
-```bash
-npm run dev      # start dev server
-npm run build    # create production build
-npm run start    # run production build locally
-npm run lint     # run eslint
-```
-
-## 🌐 Deployment
-
-This site can be easily deployed on Vercel or any other platform that supports Next.js. The default configuration is ready for Vercel deployment:
-
-```bash
-npx vercel deploy
-```
-
-Refer to the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2025–2026 Edo Priyatna — **All Rights Reserved**.  
+Disimpan sebagai arsip proyek UKOM SMK RPL dan referensi portofolio; tidak untuk redistribusi atau penggunaan komersial tanpa izin.
